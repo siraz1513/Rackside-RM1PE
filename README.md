@@ -5,6 +5,25 @@
 <p align="center"><b>Your KVM. Your rack. No cloud.</b><br>
 New software for the GL.iNet Comet Pro (GL-RM10) that keeps it private, simple and yours.</p>
 
+## This fork: Comet PoE (GL-RM1PE)
+
+This is an unofficial fork of [Rackside OS](https://github.com/Rackside-KVM/Rackside-RM10) that adds the GL.iNet
+**Comet PoE (GL-RM1PE)**. **[Read the Comet PoE guide](docs/user/comet-poe.md)** to build it, install it and create
+the password without a front screen.
+
+- **Comet PoE support**, tested on one device.
+- **H.265 in Direct mode**, next to H.264, which stays the default.
+- **USB Wi-Fi** for adapters with the Realtek RTL8812BU or RTL8822BU chip.
+
+There is no ready-made image: you build it from this source.
+
+> **On a Comet PoE, do not use the one-command install further down.** It is for the Comet Pro (GL-RM10), and the
+> wrong kernel can damage the HDMI input chip.
+
+The rest of this page is the original project's, and describes the Comet Pro.
+
+---
+
 <p align="center"><a href="https://rackside-kvm.github.io/">Website</a> · <a href="https://rackside-kvm.github.io/pt/">Em português</a> · <a href="https://rackside-kvm.github.io/docs/">Guides</a> · <a href="docs/user/install.md">Install</a> · <a href="docs/user/recovery.md">Help, it does not start</a></p>
 
 <p align="center"><img src="docs/images/front-screen.png" width="456" height="180" alt="The device's front screen with Rackside OS: the time, Wi-Fi, temperature, the address and the HDMI input"></p>
