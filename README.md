@@ -12,7 +12,7 @@ This is an unofficial fork of [Rackside OS](https://github.com/Rackside-KVM/Rack
 the password without a front screen.
 
 - **Comet PoE support**, tested on one device.
-- **H.265 in Direct mode**, next to H.264, which stays the default.
+- **H.265 in Direct and WebRTC modes**, next to H.264, which stays the default.
 - **USB Wi-Fi** for adapters with the Realtek RTL8812BU or RTL8822BU chip.
 - **Bridge Wi-Fi to the cable**, off at first: a wired device joins the Wi-Fi's network
   ([when it turns off](docs/user/comet-poe.md#when-the-bridge-turns-off)).
